@@ -1,16 +1,14 @@
-## Hi there 👋
+# Timoor Khan
 
-<!--
-**TimoorKhan58/TimoorKhan58** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build websites and business software for service teams, from the first enquiry to the final invoice. I’m based in Islamabad, Pakistan.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [R.L.C. Services](https://timoorkhan.online/projects/rlc-services-hvac) — choose an AC symptom and find the service request. Live website.
+- [City Center B-17](https://timoorkhan.online/projects/city-center-b17) — compare rental units and open a WhatsApp draft. Live website.
+- [RentCore](https://timoorkhan.online/projects/rentcore) — see how partial returns affect stock and balances. Built, pre-launch.
+- [WhatsApp appointment bot](https://timoorkhan.online/projects/whatsapp-clinic-bot) — explore a scheduling prototype with synthetic examples.
+
+I work with Next.js, TypeScript, PostgreSQL and Python.
+
+[Discuss a project](https://timoorkhan.online/contact)
